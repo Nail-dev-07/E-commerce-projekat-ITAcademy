@@ -1,0 +1,321 @@
+:root {
+    --rounded-box: 0.5rem;
+    --primary-color: #eff5cb;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "ubuntu";
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+
+header {
+    height: 80px;
+    background: var(--primary-color);
+}
+
+.navigation-action {
+    color: black;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.header-icons span {
+    font-size: 36px;
+    cursor: pointer;
+}
+
+.search-input {
+    padding: 6px 4px;
+    text-align: right;
+    border: 1px solid gray;
+    background: var(--primary-color);
+    width: 20vw;
+    border-radius: var(--rounded-box);
+    outline: none;
+}
+
+.header-search span {
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.cart-see {
+    text-decoration: none;
+    color: black;
+}
+
+.navigation-action.active {
+    color: red;
+}
+
+.acc,
+.code-text-link {
+    color: black;
+}
+
+/* KRAJ HEADER SEKCIJE */
+
+/* FOOTER */
+
+.shop-list .shop-item {
+    list-style: none;
+    cursor: pointer;
+}
+
+.info-list .info-item {
+    list-style: none;
+    cursor: pointer;
+}
+
+.support-list .support-item {
+    list-style: none;
+    cursor: pointer;
+}
+
+.footer-icon {
+    width: 28px;
+    height: auto;
+    cursor: pointer;
+}
+
+.footer-links {
+    text-decoration: none;
+}
+
+/* KRAJ FOOTER SEKCIJE */
+
+/* LANDING PAGE */
+
+.hero-section {
+    margin: 100px 0;
+}
+
+.hero-section button a {
+    font-size: 4rem;
+    padding: 2rem;
+    color: white;
+    text-decoration: none;
+}
+
+/* KRAJ LANDING PAGE-A */
+
+
+/* KATALOG STRANICA */
+
+.show-lay {
+    margin-left: auto;
+}
+
+.grid-show {
+    font-size: 28px;
+}
+
+.filter {
+    width: 20px;
+    height: auto;
+}
+
+.filter-row {
+    margin-left: auto;
+}
+
+.products-box,
+.pages {
+    margin-left: auto;
+}
+
+.filter-box {
+    height: auto;
+}
+
+.promo-section {
+    height: 200px;
+    background: var(--primary-color);
+}
+
+.promo-text {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.page {
+    width: auto;
+    height: auto;
+}
+
+/* KRAJ KATALOG STRANICE */
+
+/* CHECKOUT STRANICA */
+
+.add,
+.remove {
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+.product-line {
+    display: block;
+    margin: 0 auto;
+    width: 95%;
+}
+
+.cart-box,
+.pay-box,
+.ship-box,
+.paypal,
+.cash,
+.add-remove,
+.sm-input,
+.filter-box,
+.product-card,
+.code-input {
+    border-radius: var(--rounded-box);
+}
+
+.paypal,
+.cash {
+    width: 49%;
+    font-size: 1.5rem;
+}
+
+.paypal img {
+    width: 100%;
+    height: 40px;
+}
+
+.label {
+    font-size: 1.3rem;
+}
+
+hr {
+    margin: 0;
+}
+
+.save-info {
+    width: 24px;
+    height: auto;
+}
+
+/* KRAJ CHECKOUT STRANICE */
+
+/* LOGIN STRANICA */
+
+.breadcrumbs a {
+    color: #919191;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.new-acc {
+    text-decoration: none;
+}
+
+.login-box {
+    border: 1px solid black;
+    border-radius: var(--rounded-box);
+    padding: 2rem 5rem;
+}
+
+.check-box {
+    height: 100%;
+    width: auto;
+}
+
+.hamburger-menu {
+    display: none;
+}
+
+.hamburger {
+    cursor: pointer;
+    font-size: 36px;
+}
+
+.logo-img {
+    width: 60px;
+    height: auto;
+}
+
+.save-info-check {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.forget {
+    cursor: pointer;
+}
+
+/* KRAJ LOGIN STRANICE */
+
+/* MEDIJA KVERIJI */
+
+@media screen and (max-width:576px) {
+
+    .hamburger-menu {
+        display: flex;
+        justify-self: start;
+    }
+
+    .save-label {
+        font-size: 14px;
+    }
+
+    h5 {
+        font-size: 1.2rem;
+    }
+
+    .shop-item,
+    .info-item,
+    .support-item {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .show-txt {
+        font-size: 0.8rem;
+    }
+
+    .promo-text {
+        font-size: 1.2rem;
+    }
+
+    .grid-show {
+        font-size: 1.3rem;
+    }
+
+}
+
+@media screen and (min-width:768px) and (max-width:991px) {
+    .nav-item {
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (min-width: 992px) {
+
+    .shop-item,
+    .info-item,
+    .support-item {
+        font-size: 1.1rem;
+    }
+
+    h5 {
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (max-width: 1185px) {
+    .search-input {
+        display: none;
+    }
+}
+
+/* MEDIJA KVERIJI */

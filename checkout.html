@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+    <title>Checkout</title>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container-fluid d-flex align-items-center h-100">
+            <div class="header-row mx-auto col-12 px-sm-2 col-lg-10 d-flex justify-content-between align-items-center">
+                <div class="left-side col d-flex align-items-center gap-lg-5 col-md gap-3">
+                    <div class="hamburger-menu d-md-none d-block">
+                        <span class="material-symbols-outlined hamburger">menu</span>
+                    </div>
+                    <div class="header-search d-lg-none d-md-none">
+                        <span class="material-symbols-outlined">search</span>
+                    </div>
+                    <div class="logo d-none d-md-none d-lg-block">
+                        <a href="index.html"><img src="imgs/Black Modern MS Logo (3).png" alt="Logo"
+                                class="logo-img" /></a>
+                    </div>
+                    <nav class="navbar d-none d-lg-block d-md-block">
+                        <ul class="nav d-flex gap-5 align-items-center">
+                            <li class="nav-item"><a class="navigation-action" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="navigation-action" href="catalog.html">Shop</a></li>
+                            <li class="nav-item"><a class="navigation-action" href="#about">About</a></li>
+                            <li class="nav-item"><a class="navigation-action" href="#contacts">Contact</a></li>
+                            <li class="nav-item"><a class="navigation-action active" href="catalog.html">Sale!</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="right-side col-auto d-flex align-items-center gap-lg-5 gap-3 col-md-auto">
+                    <div class="search justify-self-center d-flex align-items-center gap-2 d-none d-md-none d-lg-block">
+                        <input type="text" class="search-input" placeholder="Search" />
+                    </div>
+                    <div class="header-icons d-flex gap-4 align-items-center justify-self-end">
+                        <a href="checkout.html" class="cart-see"><span
+                                class="material-symbols-outlined">shopping_cart</span></a>
+                        <a href="login.html" class="acc"><span
+                                class="material-symbols-outlined">account_circle</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="container d-flex flex-column gap-4 mt-4">
+        <div class="breadcrumbs d-flex align-items-center gap-2 align-items-center">
+            <a href="index.html">Home</a> <span class="material-symbols-outlined text-muted">chevron_forward</span> <a
+                href="checkout.html">Cart</a> <span class="material-symbols-outlined text-muted">chevron_forward</span>
+            <a href="#checkout-section">Checkout</a>
+        </div>
+        <h1 class="justify-content-center w-100 d-flex">Checkout</h1>
+
+        <div class="row">
+            <div class="col-12 mt-4 mb-4 d-flex flex-column flex-lg-row justify-content-between align-items-start">
+                <div class="wrapper col-12 col-lg-6 mb-4">
+                    <h2 class="h2">Review your Cart</h2>
+                    <div class="cart-box d-flex border flex-column" id="checkout-section">
+                        <div class="product row p-3">
+                            <div class="col-4">
+                                <img src="imgs/blazer.webp" alt="blazer" class="img-fluid" />
+                            </div>
+                            <div class="col-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="d-block">Blazer</span>
+                                    <span class="d-block text-muted">Size: S</span>
+                                </div>
+                                <div class="d-flex justify-content-between px-2 border add-remove align-items-center">
+                                    <span class="remove">-</span>
+                                    <span>1</span>
+                                    <span class="add">+</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <span class="d-flex justify-content-end px-2 price h5">$95</span>
+                            </div>
+                        </div>
+                        <hr class="product-line" />
+                        <div class="product row p-3">
+                            <div class="col-4">
+                                <img src="imgs/blazer.webp" alt="blazer" class="img-fluid" />
+                            </div>
+                            <div class="col-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="d-block">Blazer</span>
+                                    <span class="d-block text-muted">Size: S</span>
+                                </div>
+                                <div class="d-flex justify-content-between px-2 border add-remove align-items-center">
+                                    <span class="remove">-</span>
+                                    <span>1</span>
+                                    <span class="add">+</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <span class="d-flex justify-content-end px-2 price h5">$95</span>
+                            </div>
+                        </div>
+                        <hr class="product-line" />
+                        <div class="product row p-3">
+                            <div class="col-4">
+                                <img src="imgs/blazer.webp" alt="blazer" class="img-fluid" />
+                            </div>
+                            <div class="col-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="d-block">Blazer</span>
+                                    <span class="d-block text-muted">Size: S</span>
+                                </div>
+                                <div class="d-flex justify-content-between px-2 border add-remove align-items-center">
+                                    <span class="remove">-</span>
+                                    <span>1</span>
+                                    <span class="add">+</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <span class="d-flex justify-content-end px-2 price h5">$95</span>
+                            </div>
+                        </div>
+                        <hr class="product-line">
+                        <div class="product row p-3">
+                            <div class="col-4">
+                                <img src="imgs/blazer.webp" alt="blazer" class="img-fluid" />
+                            </div>
+                            <div class="col-4 d-flex flex-column justify-content-between">
+                                <div>
+                                    <span class="d-block">Blazer</span>
+                                    <span class="d-block text-muted">Size: S</span>
+                                </div>
+                                <div class="d-flex justify-content-between px-2 border add-remove align-items-center">
+                                    <span class="remove">-</span>
+                                    <span>1</span>
+                                    <span class="add">+</span>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <span class="d-flex justify-content-end px-2 price h5">$95</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="coupon-section col-12 col-lg-4 d-flex flex-column gap-3 justify-content-center">
+                    <hr class="text-muted" />
+                    <h2 class="h2">Order Summary</h2>
+                    <div class="d-flex justify-content-between">
+                        <span class="subtotal">Subtotal</span>
+                        <span class="subtotal-price">$252</span>
+                    </div>
+                    <div class="d-flex justify-content-between">
+                        <span class="discount">Discount</span>
+                        <span class="discount-value">0</span>
+                    </div>
+                    <hr class="text-muted" />
+                    <div class="d-flex justify-content-between">
+                        <h3 class="h3">Total</h2>
+                            <h3 class="h3">$252</h2>
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <input type="text" placeholder="Add promo code" class="text-center col-8 py-1 code-input" id="promo-input" />
+                        <button class="btn-dark btn col-3" onclick="validateAndNotify()">Apply</button>
+                    </div>
+                    <a href="#checkout"><button class="btn-dark btn w-100">Go to Checkout</button></a>
+                    <div class="mt-5 d-flex flex-column">
+                        <p>Prices and costs are not displayed until you complete your purchase.</p>
+                        <p>You have 30 days to change your mind. Read more about <a href="#about" class="code-text-link">Delivery and
+                                Return</a></p>
+                        <p>Need help? Please contact <a href="#about" class="code-text-link">Customer Support</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row d-lg-flex flex-row justify-content-between flex-wrap" id="checkout">
+            <div class="col-12 col-lg-6 mb-4 mt-4">
+                <h2 class="h2">Payment Information</h2>
+                <div class="pay-box col-12 d-flex flex-column gap-4 justify-self-center border p-3">
+                    <div class="row d-flex flex-row justify-content-between px-2 gap-1">
+                        <button type="button" class="btn border paypal"><img src="imgs/paypal.png"
+                                alt="paypal"></button>
+                        <button type="button" class="btn btn-dark cash">Cash</button>
+                    </div>
+                    <div class="col-12 d-flex flex-column">
+                        <span class="form-label label">Cardholder Name</span>
+                        <input type="text" class="form-control" id="cardholder" />
+                    </div>
+                    <div class="col-12 d-flex flex-column">
+                        <span class="form-label label">Cardnumber</span>
+                        <input type="text" class="form-control" id="cardnumber" />
+                    </div>
+                    <div class="col-12">
+                        <div class="row d-flex p-1">
+                            <span class="label col-4">Month</span>
+                            <span class="label col-4">Year</span>
+                            <span class="label col-4">CVC</span>
+                        </div>
+                        <div class="col-12 p-1 justify-content-between d-flex gap-2 flex-row">
+                            <input type="text" class="sm-input col-4 p-1" id="month" />
+                            <input type="text" class="sm-input col-4 p-1" id="year" />
+                            <input type="text" class="sm-input col-4 p-1" id="cvc" />
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button class="btn btn-dark w-100 text-center pay-btn">Pay</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 mt-4 mb-4">
+                <h2 class="h2">Shipping Information</h2>
+                <div
+                    class="col-12 ship-box d-flex flex-column gap-2 border justify-self-center justify-content-center px-2 py-4">
+                    <div class="col-12 d-flex justify-content-between">
+                        <span class="label col-5">First Name</span>
+                        <span class="label col-5">Last Name</span>
+                    </div>
+                    <div class="col-12 d-flex justify-content-between">
+                        <input type="text" class="col-5 p-1 sm-input" />
+                        <input type="text" class="col-5 p-1 sm-input" />
+                    </div>
+                    <div class="d-flex flex-column col-12">
+                        <span class="label">Address</span>
+                        <input type="text" class="sm-input p-1" />
+                    </div>
+                    <div class="d-flex flex-column col-12">
+                        <span class="label">Apartment, suite etc.</span>
+                        <input type="text" class="sm-input p-1" />
+                    </div>
+                    <div class="col-12">
+                        <div class="col-12 d-flex justify-content-between">
+                            <span class="label col-3">Country</span>
+                            <span class="label col-3">City</span>
+                            <span class="label col-3">Zipcode</span>
+                        </div>
+                        <div class="col-12 justify-content-between d-flex gap-1 flex-row">
+                            <input type="text" class="sm-input col-3 p-1" id="country" />
+                            <input type="text" class="sm-input col-3 p-1" id="city" />
+                            <input type="text" class="sm-input col-3 p-1" id="zipcode" />
+                        </div>
+                    </div>
+                    <div class="check-row d-flex col-12 gap-3">
+                        <input type="checkbox" class="save-info" />
+                        <span class="text-muted save-info-text label">Save contact information</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="d-flex flex-column justify-content-between mt-lg-5 gap-4">
+        <div class="d-flex flex-row promo-section w-100 px-3 py-2 align-items-center mt-4 justify-content-center">
+            <div class="col-6 col-lg-4">
+                <span class="text-bold promo-text">STAY UP TO DATE ABOUT OUR BEST OFFERS</span>
+            </div>
+            <div class="col-6 col-lg-4 d-flex flex-column gap-3">
+                <input type="text" class="p-2" placeholder="Type your e-mail here" />
+                <button class="btn btn-dark w-100">Subscribe to newsletter</button>
+            </div>
+        </div>
+        <div class="px-5 d-flex gap-3 justify-content-between">
+            <div class="shop d-flex flex-column gap-lg-5 gap-2 justify-content-start">
+                <h5>SHOP</h5>
+                <ul class="shop-list d-flex flex-column gap-lg-3 p-0 gap-3">
+                    <li class="shop-item text-muted">Dresses</li>
+                    <li class="shop-item text-muted">Jackets</li>
+                    <li class="shop-item text-muted">Skirts</li>
+                    <li class="shop-item text-muted">Shoes & Bags</li>
+                    <li class="shop-item text-muted">Gift Cards</li>
+                    <li class="shop-item text-muted">Sales & Offers</li>
+                </ul>
+            </div>
+            <div class="info d-flex flex-column gap-lg-5 gap-2 justify-content-start">
+                <h5>INFORMATION</h5>
+                <ul class="info-list d-flex flex-column gap-lg-3 p-0 gap-3">
+                    <li class="info-item text-muted">About</li>
+                    <li class="info-item text-muted">Terms and Conditions</li>
+                    <li class="info-item text-muted">Privacy Policy</li>
+                    <li class="info-item text-muted">Delivery and Return</li>
+                </ul>
+            </div>
+            <div class="support d-flex flex-column gap-lg-5 gap-2 justify-content-start">
+                <h5>CUSTOMER SUPPORT</h5>
+                <ul class="support-list d-flex flex-column gap-lg-3 p-0 gap-3" id="about">
+                    <li class="support-item text-muted">Contact</li>
+                    <li class="support-item text-muted">Help</li>
+                    <li class="support-item text-muted">FAQ</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <div class="last-row d-flex px-5 justify-content-between align-items-center py-2">
+        <div class="txt-left">
+            Designed and developed by: <strong>ITAcademy</strong>
+        </div>
+        <div class="icons-right d-flex gap-lg-4 justify-content-end align-items-center gap-3" id="contacts">
+            <img src="imgs/facebook (2) 2.png" class="footer-icon" />
+            <img src="imgs/instagram (2) 2.png" class="footer-icon" />
+            <img src="imgs/tik-tok (2) 2.png" class="footer-icon" />
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
